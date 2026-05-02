@@ -1,0 +1,5 @@
+/home/emilrzaev28/Emil2007emka/workspace/projects/lab06/_build/CMakeFiles/print.dir
+/home/emilrzaev28/Emil2007emka/workspace/projects/lab06/_build/CMakeFiles/example1.dir
+/home/emilrzaev28/Emil2007emka/workspace/projects/lab06/_build/CMakeFiles/example2.dir
+/home/emilrzaev28/Emil2007emka/workspace/projects/lab06/_build/CMakeFiles/edit_cache.dir
+/home/emilrzaev28/Emil2007emka/workspace/projects/lab06/_build/CMakeFiles/rebuild_cache.dir
