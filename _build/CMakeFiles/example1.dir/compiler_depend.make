@@ -84,6 +84,7 @@ CMakeFiles/example1.dir/examples/example1.cpp.o: /home/emilrzaev28/Emil2007emka/
   /usr/include/c++/13/initializer_list \
   /usr/include/c++/13/ios \
   /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iostream \
   /usr/include/c++/13/istream \
   /usr/include/c++/13/new \
   /usr/include/c++/13/ostream \
@@ -273,6 +274,8 @@ CMakeFiles/example1.dir/examples/example1.cpp.o: /home/emilrzaev28/Emil2007emka/
 /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/setjmp.h:
+
+/usr/include/x86_64-linux-gnu/bits/select.h:
 
 /usr/include/c++/13/bits/string_view.tcc:
 
@@ -490,6 +493,8 @@ CMakeFiles/example1.dir/examples/example1.cpp.o: /home/emilrzaev28/Emil2007emka/
 
 /usr/include/c++/13/ext/type_traits.h:
 
+/usr/include/c++/13/iostream:
+
 /usr/include/c++/13/initializer_list:
 
 /usr/include/c++/13/istream:
@@ -571,7 +576,5 @@ CMakeFiles/example1.dir/examples/example1.cpp.o: /home/emilrzaev28/Emil2007emka/
 /usr/include/x86_64-linux-gnu/bits/floatn-common.h:
 
 /usr/include/x86_64-linux-gnu/bits/locale.h:
-
-/usr/include/x86_64-linux-gnu/bits/select.h:
 
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h:
